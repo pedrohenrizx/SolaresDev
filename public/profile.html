@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil Profissional - FluxoAgil</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script type="module" src="/js/firebase-config.js"></script>
+    <script type="module" src="/js/auth.js"></script>
+</head>
+<body class="bg-gray-100">
+    <nav class="bg-blue-600 p-4 text-white flex justify-between items-center">
+        <h1 class="text-2xl font-bold">FluxoAgil - Perfil</h1>
+        <div>
+            <a href="/dashboard" class="mr-4 hover:underline">Dashboard</a>
+            <a href="/marketplace" class="mr-4 hover:underline">Marketplace</a>
+            <button id="logoutButton" class="bg-red-500 px-3 py-1 rounded hover:bg-red-600">Sair</button>
+        </div>
+    </nav>
+
+    <div class="container mx-auto p-8 max-w-2xl">
+        <div class="bg-white p-8 rounded-lg shadow">
+            <div class="flex items-center mb-6">
+                <img id="userAvatar" src="https://via.placeholder.com/100" alt="Avatar" class="w-24 h-24 rounded-full mr-6">
+                <div>
+                    <h2 id="userName" class="text-2xl font-bold">Carregando...</h2>
+                    <p id="userEmail" class="text-gray-600">carregando@email.com</p>
+                </div>
+            </div>
+
+            <hr class="my-6">
+
+            <h3 class="text-xl font-bold mb-4">Ações Rápidas</h3>
+            <div class="space-x-4">
+                <button class="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600">Check-in Geolocalizado</button>
+                <button class="bg-gray-500 text-white px-4 py-2 rounded hover:bg-gray-600">Meu Extrato</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
